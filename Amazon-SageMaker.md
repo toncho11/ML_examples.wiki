@@ -2,3 +2,5 @@
   * can produce new features
 * Features are saved to **Feature Store** - a feature can have multiple versions
 * SageMaker Clarify - ensures that training data and features are well balanced
+  * to inspect individual predictions to understand how each feature plays a role in the prediction
+  * can check the model isn't overly reliant on features that underrepresented in the data
