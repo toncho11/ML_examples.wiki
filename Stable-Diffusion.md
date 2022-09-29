@@ -1,3 +1,3 @@
 Stable Diffusion is a [deep learning](https://en.wikipedia.org/wiki/Deep_learning), [text-to-image model](https://en.wikipedia.org/wiki/Text-to-image_model) released by startup StabilityAI in 2022. It is primarily used to generate detailed images conditioned on text descriptions, though it can also be applied to other tasks such as inpainting, outpainting, and generating image-to-image translations guided by a [text prompt](https://en.wikipedia.org/wiki/Prompt_engineering).
 
-* Stable Diffusion for image compression (comparison vs jpg)
+* [Stable Diffusion for image compression (comparison vs jpg)](https://pub.towardsai.net/stable-diffusion-based-image-compresssion-6f1f0a399202)
