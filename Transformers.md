@@ -8,3 +8,4 @@
   * chatbots
 
 * BERT a type of Attention Model and Transformer model
+  * can produce contextualized token embeddings (representation of the input text)
