@@ -7,5 +7,5 @@
   * image captioning
   * chatbots
 
-* BERT a type of Attention Model and Transformer model
+* BERT a type of Attention Model and Transformer Model
   * can produce contextualized token embeddings (representation of the input text)
