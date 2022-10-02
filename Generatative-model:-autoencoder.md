@@ -1,0 +1,1 @@
+* common architecture: Input => Encoder => Intermediate vector / Encoder vector/ Encoder outputs / Code => Decoder => Prediction
