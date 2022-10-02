@@ -1,5 +1,5 @@
 * use of RNN (which allows previous outputs to be used as inputs)
-* common architecture: Input => Encoder => Intermediate vector / Encoder vector/ Encoder outputs => Decoder => Prediction
+* common architecture: Input => Encoder => Intermediate vector / Encoder vector/ Encoder outputs / Code => Decoder => Prediction
 * can be used for 
   * translation
   * text to summary
