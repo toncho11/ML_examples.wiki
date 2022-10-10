@@ -7,3 +7,5 @@
 * SageMaker **Clarify** and **Debugger** can be use to improve performance to identify sources of errors and slowness
 * 2 months free
 * **you need to [shutdown manually all instances/kernels/apps](https://www.youtube.com/watch?v=91z9s7iboeM&t=596s) to avoid charges**. You also need to click on "Delete all resources" on solutions you won't be using anymore.
+* `Canvas` is different from `Studio` as it allows for no coding and requires no ML expertise
+* SageMaker generates pre-trianed models. These models can be used with Python utilizing SageMaker Python API SDK. An Endpoint is created that can be consumed and used for making predictions. The whole tutorial is [here](https://sagemaker-examples.readthedocs.io/en/latest/sagemaker-python-sdk/1P_kmeans_lowlevel/kmeans_mnist_lowlevel.html#Set-up-hosting-for-the-model).  
