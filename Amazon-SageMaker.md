@@ -5,3 +5,5 @@
   * to inspect individual predictions to understand how each feature plays a role in the prediction
   * can check the model isn't overly reliant on features that underrepresented in the data
 * SageMaker **Clarify** and **Debugger** can be use to improve performance to identify sources of errors and slowness
+* 2 months free
+* **you need to it shutdown manually to avoid charges**
