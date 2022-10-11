@@ -1,4 +1,4 @@
-It is possible to use SageMaker using Python and training on your local computer. 
+It is possible to use SageMaker using Python and training on your local computer. In this case "locally" means on your computer and using SageMaker APIs. Another option (not discussed here) is to use your local installation of TensorFlow and only use SageMaker to deploy your model to an end point.
 
 Sources:
 * https://gitlab.com/juliensimon/aim410/-/blob/master/local_training.ipynb
@@ -7,7 +7,7 @@ Sources:
 How it works?
 
 * you need to install the sagemaker python package
-* you need Docker because most frameworks such as TensorFlow are provided as big docker images and automatically downloaded
+* you need Docker because most frameworks such as TensorFlow are provided (from SageMaker) as big docker images and automatically downloaded
 * you need to set the region and role in your python script
 * you can use [Amazon's cli](https://aws.amazon.com/cli/) to find your SageMaker role using the following command: `aws iam list-roles|grep SageMaker-Execution`
 * you are limited to the number of Docker containers provided by the sagemaker python module
@@ -25,3 +25,5 @@ role = 'YOUR_ROLE'
 ```
 
 You can work on a local data and your local CPU or GPU.
+
+Alternatively you can use a native version (not provided from SageMaker) of your ML framework and just use SageMaker to deploy your model.
