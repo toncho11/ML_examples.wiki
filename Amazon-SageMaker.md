@@ -13,7 +13,7 @@
 * Different deployment scenarios are explained [here](https://www.youtube.com/watch?v=dT8jmdF-ZWw&ab_channel=JulienSimon). It is configured int the end point config where for each model you can specify how many instances, their type and model weight.
   * Deploy a single model on a real-time end point
   * Deploy model variants (also called production variants) on the same end point - this is useful if you want to gradually introduce a new model in production before deploying it 100%
-  * Multi-model end points - where you can dynamically load and unload a large number of models on the same end point. This allows a different model for each customer for example
+  * Multi-model end points - where you can dynamically load and unload a large number of models on the same end point. This allows a different model for each customer for example. You can actually select which model you want to use when calling the end point.
 * Examples:
   * An [SageMaker notebook](https://github.com/aws/amazon-sagemaker-examples/blob/main/advanced_functionality/tensorflow_iris_byom/tensorflow_BYOM_iris.ipynb) where you train locally and you deploy your model on an Amazon end point using SageMaker
     * you use SageMaker SDK on your local computer in the form of notebook
