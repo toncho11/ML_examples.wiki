@@ -15,4 +15,10 @@
   * Deploy model variants (also called production variants) on the same end point - this is useful if you want to gradually introduce a new model in production before deploying it 100%
   * Multi-model end points - where you can dynamically load and unload a large number of models on the same end point. This allows a different model for each customer for example
 * Examples:
-  * An [SageMaker notebook] where you train locally and you deploy your model on an Amazon end point using SageMaker
+  * An [SageMaker notebook](https://github.com/aws/amazon-sagemaker-examples/blob/main/advanced_functionality/tensorflow_iris_byom/tensorflow_BYOM_iris.ipynb) where you train locally and you deploy your model on an Amazon end point using SageMaker
+    * you use SageMaker SDK on your local computer in the form of notebook
+    * some configuration of roles might be required
+    * classifier is trained locally
+    * your Tensor Flow model must slightly changed to be used by SageMaker
+    * load this model into SageMaker utilizing: `sagemaker.tensorflow.model.TensorFlowModel`
+    * create an end point by calling the `deploy` method of your SageMaker Tensor Flow model
