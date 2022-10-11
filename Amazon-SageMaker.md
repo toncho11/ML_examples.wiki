@@ -14,3 +14,5 @@
   * Deploy a single model on a real-time end point
   * Deploy model variants (also called production variants) on the same end point - this is useful if you want to gradually introduce a new model in production before deploying it 100%
   * Multi-model end points - where you can dynamically load and unload a large number of models on the same end point. This allows a different model for each customer for example
+* Examples:
+  * An [SageMaker notebook] where you train locally and you deploy your model on an Amazon end point using SageMaker
