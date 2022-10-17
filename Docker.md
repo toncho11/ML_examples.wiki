@@ -30,7 +30,7 @@ Docker error 137 means that the container was forcibly closed.
 Delete an image:
 `docker image rm ID`
 
-Docker Compose is a container orchestration technology that’s intended to run a number of containers on a single host machine. En comparison Kubernetes is oriented is oriented towards multiple Worker Nodes (multiple machines).
+Docker Compose is a container orchestration technology that’s intended to run a number of containers on a single host machine. Kubernetes on the other hand is intended to run containers as service over one or many machines, virtual or real.
 
 
 
