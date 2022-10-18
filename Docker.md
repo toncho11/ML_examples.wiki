@@ -19,6 +19,12 @@ Access the container entering bash:
 Stop a container: 
 `docker stop ID`
 
+Stop all containers on Windows:
+`FOR /f "tokens=*" %i IN ('docker ps -q') DO docker stop %i`
+
+Stop all containers on Linux:
+`docker kill $(docker ps -q)`
+
 Delete a docker container:
 `docker rm ID`
 
