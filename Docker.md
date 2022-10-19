@@ -10,8 +10,11 @@ Show only running containers:
 Create a new container from the specified image
 `docker create ImageID`
 
-Start a container from iamge:
+Create a container and start it:
 `docker run -it -d ID`
+
+Start an existing container:
+`docker start ID`
 
 Get IP address of the container:
 `docker inspect <container id> | findstr "IPAddress"`
