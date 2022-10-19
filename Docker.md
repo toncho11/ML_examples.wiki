@@ -7,6 +7,9 @@ Show all containers:
 Show only running containers:
 `docker ps`
 
+Create a new container from the specified image
+`docker create ImageID`
+
 Start a container from iamge:
 `docker run -it -d ID`
 
