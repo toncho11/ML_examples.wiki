@@ -1,4 +1,21 @@
 # Types of models
 
-| Generative model | Discriminative model | Discriminative without Probabilstic Model |
-| Generative model | Discriminative model | Descriminative |
+3 categories:
+
+| Type 1 | Type 2| Type 3|
+| --- | ----------- | --- |
+| Generative model | Discriminative model | Discriminative without probabilistic model |
+| Generative learning | Conditional learning | Discriminative learning |
+
+Alternatively 2 categories where the second and the third are called "Desciminative". 
+
+| Type 1 | Type 2|
+| --- | ----------- |
+| Generative model | Discriminative model |
+| Generative classifiers (joint distribution) | Discriminative classifiers (conditional distribution or no distribution) |
+
+# Examples
+
+| Type | Examples |
+| --- | ----------- |
+| Generative model | GAN |
