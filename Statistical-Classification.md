@@ -19,3 +19,4 @@ Alternatively 2 categories where the second and the third are called "Desciminat
 | Type | Examples |
 | --- | ----------- |
 | Generative model | GAN |
+
