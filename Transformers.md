@@ -2,7 +2,7 @@ Transformers are an architecture introduced in 2017, used primarily in the field
 
 The most popular Transformers are BERT and GPT-2. Hugging Face has other Transformers available for you to experiment with.
 
-## Details:
+## Details
 
 * use of RNN (which allows previous outputs to be used as inputs)
 * can be used for 
@@ -15,6 +15,6 @@ The most popular Transformers are BERT and GPT-2. Hugging Face has other Transfo
 * BERT is a type of Attention Model and Transformer Model
   * can produce contextualized token embeddings (representation of the input text)
 
-## Links:
+## Links
 * [The Illustrated Transformer](http://jalammar.github.io/illustrated-transformer/)
 * [How do Transformers Work in NLP?](https://www.analyticsvidhya.com/blog/2019/06/understanding-transformers-nlp-state-of-the-art-models/)
