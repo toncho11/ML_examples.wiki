@@ -12,7 +12,7 @@
 | BNCI2014009 | 16 | 10 | 206 | 256 | Yes |
 | EPFLP300 | 32 | 8 | 2049 | 256 | Yes |
 | Lee2019_ERP | 64 | 54 | Unknown | 1000 | Yes ??? |
-| DemonsP300 | 8 | 60 | Unknown | 500 | Yes |
+| DemonsP300 | 8 | 60 | 501 | 500 | Yes |
 
 # Table 2 Additional Info
 
