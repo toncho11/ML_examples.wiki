@@ -1,6 +1,7 @@
 # Table 1 Basic Info
 | Name | Electrodes count | Subjects count | Epoch Length | Frequency | Available in MOABB |
 | ------------- | ------------- |------------- |------------- |------------- |------------- |
+| bi2012a | 16 | 25 | Unknown | 128 | No ??? |
 | bi2013a | 16 | 24 | 513 | 512 | Yes ??? |
 | bi2014a | 16 | 64 | 513 | 512 | Yes |
 | bi2014b | 32/64 | 19/38 | 513 | 512 | Yes |
