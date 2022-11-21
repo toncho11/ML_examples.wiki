@@ -1,4 +1,5 @@
 
+Table 1 Basic Info
 | Name | Electrodes count | Subjects count | Epoch Length | Frequency | Channel Names | Available in MOABB | Comment |
 | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
 | bi2012a | 16 | 25 | Unknown | 128 | ["F7", "F3", "F4", "F8", "T7", "C3", "CZ", "C4", "T8", "P7", "P3", "PZ", "P4", "P8", "O1"]| No | |
@@ -12,3 +13,10 @@
 | BNCI2015003 | 8 | 10 | 206 | 256 | ["Fz", "Cz", "P3", "Pz", "P4", "PO7", "Oz", "PO8"] | Yes | |
 | BNCI2014009 | 16 | 10 | 206 | 256 | "Fz", "FCz", "Cz", "CPz", "Pz", "Oz", "F3", "F4", "C3", "C4", "CP3", "CP4", "P3", "P4", "PO7", "PO8"] | Yes | |
 
+# Table 2 Additional Info
+| Name | Electrodes Names | Comment |
+| ------------- | ------------- |------------- |
+| bi2012a | | |
+| bi2012a | | |
+| bi2012a | | |
+| bi2012a | | |
