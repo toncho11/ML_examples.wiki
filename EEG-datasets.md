@@ -1,17 +1,17 @@
 
 Table 1 Basic Info
-| Name | Electrodes count | Subjects count | Epoch Length | Frequency | Channel Names | Available in MOABB | Comment |
-| ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
-| bi2012a | 16 | 25 | Unknown | 128 | | No  | |
-| bi2013a | 16 | 25 | Unknown | 512 | | Yes | |
-| bi2014a | 16 | 64 | 513 | Unknown | | Yes | |
-| bi2014b | 32/64 | 19/38 | Unknown | 512 | | Yes | |
-| bi2015a | 32| 43 | | 512 | | Yes | |
-| bi2015b | 32 | 44| | 512 | ["FP1", "FP2", "AFz", "F7", "F3", "F4", "F8", "FC5", "FC1", "FC2", "FC6", "T7", "C3", "Cz", "C4", "T8", "CP5", "CP1", "CP2", "CP6", "P7", "P3", "Pz", "P4", "P8", "PO7", "O1", "Oz", "O2", "PO8", "PO9" , "PO10"] | Yes | |
-| BNCI2014008 | 8 | 64 | 256 | 257 | | Yes | |
-| bi2013a | 16 | 24 | 513 | 512 | | Yes | |
-| BNCI2015003 | 8 | 10 | 206 | 256 | | Yes | |
-| BNCI2014009 | 16 | 10 | 206 | 256 | | Yes | |
+| Name | Electrodes count | Subjects count | Epoch Length | Frequency | Available in MOABB |
+| ------------- | ------------- |------------- |------------- |------------- |------------- |
+| bi2012a | 16 | 25 | Unknown | 128 | No |
+| bi2013a | 16 | 25 | Unknown | 512 | Yes |
+| bi2014a | 16 | 64 | 513 | Unknown | Yes |
+| bi2014b | 32/64 | 19/38 | Unknown | 512 | Yes |
+| bi2015a | 32| 43 | | 512 | Yes |
+| bi2015b | 32 | 44| | 512 | Yes |
+| BNCI2014008 | 8 | 64 | 256 | 257 | Yes |
+| bi2013a | 16 | 24 | 513 | 512 | Yes |
+| BNCI2015003 | 8 | 10 | 206 | 256 | Yes |
+| BNCI2014009 | 16 | 10 | 206 | 256 | Yes |
 
 # Table 2 Additional Info
 | Name | Electrodes Names | Comment |
