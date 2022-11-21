@@ -11,6 +11,7 @@
 | BNCI2015003 | 8 | 10 | 206 | 256 | Yes |
 | BNCI2014009 | 16 | 10 | 206 | 256 | Yes |
 | EPFLP300 | 32 | 8 | 2049 | 256 | Yes |
+| Lee2019_ERP | 64 | 54 | Unknown | 1000 | Yes ??? |
 
 # Table 2 Additional Info
 
