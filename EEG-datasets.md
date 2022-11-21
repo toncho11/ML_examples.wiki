@@ -15,4 +15,14 @@
 | DemonsP300 | 8 | 60 | 501 | 500 | Yes |
 
 # Table 2 Additional Info
+| Name | Electrodes Names | Comment |
+| ------------- | ------------- |------------- |
+| bi2012a | ["F7", "F3", "F4", "F8", "T7", "C3", "CZ", "C4", "T8", "P7", "P3", "PZ", "P4", "P8", "O1"] | |
+| bi2013a | ["FP1", "FP2", "F5", "AFz", "F6", "T7", "Cz", "T8", "P7", "P3", "Pz", "P4", "P8", "O1", "Oz", "O2"]| NonAdaptive, Adaptive, Training |
+| bi2014a | ["Fp1", "Fp2", "F5", "AFZ", "F6", "T7", "Cz", "T8", "P7", "P3" , "PZ", "P4" , "P8", "O1", "Oz", "O2" | Participants 62, 63, 64 should not be included |
+| bi2014b | ["FP1", "FP2", "AFz", "F7", "F3", "F4", "F8", "FC5", "FC1", "FC2", "FC6", "T7", "C3", "Cz", "C4", "T8", "CP5", "CP1", "CP2", "CP6", "P7", "P3", "Pz", "P4", "P8", "PO7", "O1", "Oz", "O2", "PO8", "PO9" , "PO10"]| |
+| bi2015a | ["FP1", "FP2", "AFz", "F7", "F3", "F4", "F8", "FC5", "FC1", "FC2", "FC6", "T7", "C3", "Cz", "C4", "T8", "CP5", "CP1", "CP2", "CP6", "P7", "P3", "Pz", "P4", "P8", "PO7", "O1", "Oz", "O2", "PO8", "PO9" , "PO10"]| Using different flash duration 50ms, 80ms and 110ms |
+| BNCI2014008 | ["Fz", "Cz", "Pz", "Oz", "P3", "P4", "PO7","PO8"] | |
+| BNCI2015003 | ["Fz", "Cz", "P3", "Pz", "P4", "PO7", "Oz", "PO8"] | |
+| BNCI2014009 | ["Fz", "FCz", "Cz", "CPz", "Pz", "Oz", "F3", "F4", "C3", "C4", "CP3", "CP4", "P3", "P4", "PO7", "PO8"]| |
 
