@@ -11,7 +11,7 @@ Contains information about visual P300 datasets (usually available from MOABB).
 | BNCI2014008 | 8 | 8 | 257 | 256 | Yes | OK |
 | BNCI2015003 | 8 | 10 | 206 | 256 | Yes | OK |
 | BNCI2014009 | 16 | 10 | 206 | 256 | Yes | OK |
-| EPFLP300 | 32 | 8 | 2049 | 256 | Yes | OK |
+| EPFLP300 | 32 | 8 | 2048 | 256 | Yes | OK |
 | Lee2019_ERP | 64 | 54 | Unknown | 1000 | Yes | Error |
 | DemonsP300 | 8 | 60 | 501 | 500 | Yes | OK |
 
