@@ -3,7 +3,7 @@ Contains information about visual P300 datasets (usually available from MOABB).
 # Table 1 Basic Info
 | Name | Electrodes count | Subjects count | Epoch length | Frequency | Available in MOABB | Status |
 | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |
-| bi2013a | 16 | 24 | 513 | 512 | Yes | Error |
+| bi2013a | 16 | 24 | 513 | 512 | Yes | OK |
 | bi2014a | 16 | 64 | 513 | 512 | Yes | OK |
 | bi2014b | 32/64 | 19/38 | 513 | 512 | Yes | OK |
 | bi2015a | 32 | 43 | 513 | 512 | Yes | OK |
@@ -51,3 +51,7 @@ for d in [bi2013a(), DemonsP300(), bi2014a(), bi2014b(), bi2015a(), bi2015b(), B
     GetDataSetInfo(d)
     print("======================================================================================")
 ```
+
+You can resample data using: https://mne.tools/stable/auto_tutorials/preprocessing/30_filtering_resampling.html#sphx-glr-auto-tutorials-preprocessing-30-filtering-resampling-py
+
+If there is a problem with downloading the data you can remove the folder of the dataset in mne_data folder and try again. 
