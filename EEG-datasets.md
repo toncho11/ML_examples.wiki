@@ -52,6 +52,8 @@ for d in [bi2013a(), DemonsP300(), bi2014a(), bi2014b(), bi2015a(), bi2015b(), B
     print("======================================================================================")
 ```
 
-You can resample data using: https://mne.tools/stable/auto_tutorials/preprocessing/30_filtering_resampling.html#sphx-glr-auto-tutorials-preprocessing-30-filtering-resampling-py
+You can resample data using: 
+* paradigm = LeftRightImagery(channels=["C3", "C4", "Cz"], resample=200.0)
+* https://mne.tools/stable/auto_tutorials/preprocessing/30_filtering_resampling.html#sphx-glr-auto-tutorials-preprocessing-30-filtering-resampling-py
 
 If there is a problem with downloading the data you can remove the folder of the dataset in mne_data folder and try again. 
