@@ -56,4 +56,4 @@ You can resample data using:
 * [paradigm = LeftRightImagery(channels=["C3", "C4", "Cz"], resample=200.0)](http://moabb.neurotechx.com/docs/auto_examples/advanced_examples/plot_select_electrodes_resample.html)
 * https://mne.tools/stable/auto_tutorials/preprocessing/30_filtering_resampling.html#sphx-glr-auto-tutorials-preprocessing-30-filtering-resampling-py
 
-If there is a problem with downloading the data you can remove the folder of the dataset in mne_data folder and try again. 
+If there is a problem with downloading the data you can remove the particular folder of a dataset in the base folder mne_data and try again. 
