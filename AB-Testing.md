@@ -1,8 +1,12 @@
-https://towardsdatascience.com/bayesian-a-b-testing-and-its-benefits-a7bbe5cb5103
-https://www.dynamicyield.com/lesson/bayesian-testing/
-https://www.dynamicyield.com/lesson/bayesian-approach-to-ab-testing/
+Bayesian A/B Testing in 5 Minutes https://towardsdatascience.com/bayesian-a-b-testing-and-its-benefits-a7bbe5cb5103
 
-http://jakevdp.github.io/blog/2014/03/11/frequentism-and-bayesianism-a-practical-intro/
+Frequentist vs. Bayesian approach in A/B testing https://www.dynamicyield.com/lesson/bayesian-testing/
+
+The Bayesian Approach to A/B Testing https://www.dynamicyield.com/lesson/bayesian-approach-to-ab-testing/
+
+Frequentism and Bayesianism: A Practical Introduction http://jakevdp.github.io/blog/2014/03/11/frequentism-and-bayesianism-a-practical-intro/
+
+Very good article that explains common issues with A/B Testing https://towardsdatascience.com/the-joy-of-a-b-testing-theory-practice-and-pitfalls-de58acbdb04a
 
 # Frequentist vs Bayesian approach to A/B Testing
 
