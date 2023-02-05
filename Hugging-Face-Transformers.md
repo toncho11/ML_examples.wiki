@@ -6,3 +6,6 @@ An additional component, usually made up of one or a few layers, to convert the 
 
 ## AutoModel
 An object that returns the correct architecture based on the checkpoint.
+
+## Sigmoid vs SoftMax 
+Sigmoid is used for binary classification methods where we only have 2 classes, while SoftMax applies to multiclass problems. In fact, the SoftMax function is an extension of the Sigmoid function.
