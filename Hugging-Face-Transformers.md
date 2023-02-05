@@ -9,3 +9,6 @@ An object that returns the correct architecture based on the checkpoint.
 
 ## Sigmoid vs SoftMax 
 Sigmoid is used for binary classification methods where we only have 2 classes, while SoftMax applies to multiclass problems. In fact, the SoftMax function is an extension of the Sigmoid function.
+
+## Techniques to be aware of when batching sequences of different lengths together
+Truncating, Padding and Attention Masking
