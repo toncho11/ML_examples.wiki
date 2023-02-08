@@ -8,6 +8,8 @@ Frequentism and Bayesianism: A Practical Introduction http://jakevdp.github.io/b
 
 Very good article that explains common issues with A/B Testing https://towardsdatascience.com/the-joy-of-a-b-testing-theory-practice-and-pitfalls-de58acbdb04a
 
+Good explanation of Hypothesis A/B Testing (Type 1, Type 2 error) https://towardsdatascience.com/a-quick-start-guide-to-a-b-testing-da71de09b61d
+
 # Frequentist vs Bayesian approach to A/B Testing
 
 In a context of very large volumes and no time constraints, the frequentist approach is easy to implement and gives satisfying results. However, the p-value concept is often misunderstood and the business may think we answer the following question while we’re not: “what is the probability that version B is better than version A?”. Whereas, Bayesian A/B testing could tackle this specific question better.
