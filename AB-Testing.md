@@ -10,6 +10,8 @@ Very good article that explains common issues with A/B Testing https://towardsda
 
 Good explanation of Hypothesis A/B Testing (Type 1, Type 2 error) https://towardsdatascience.com/a-quick-start-guide-to-a-b-testing-da71de09b61d
 
+A/B testing — Is there a better way? An exploration of multi-armed bandits. The MAB algorithm is an optimisation process that changes the allocation of impressions to the best-performing version. It answers the explore vs exploit dilemma. https://towardsdatascience.com/a-b-testing-is-there-a-better-way-an-exploration-of-multi-armed-bandits-98ca927b357d
+
 # Frequentist vs Bayesian approach to A/B Testing
 
 In a context of very large volumes and no time constraints, the frequentist approach is easy to implement and gives satisfying results. However, the p-value concept is often misunderstood and the business may think we answer the following question while we’re not: “what is the probability that version B is better than version A?”. Whereas, Bayesian A/B testing could tackle this specific question better.
