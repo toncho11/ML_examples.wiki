@@ -21,3 +21,9 @@ Finally, you have to choose a significance level, usually called alpha, which re
 
 ### Type II Error
 A Type II error is not rejecting the null hypothesis when we actually should. In our example, imagine version B performs better than version A but our test doesn’t offer enough power to reject the null hypothesis and so we keep version A and lose an opportunity to improve performance.
+
+### Effect Size (ES)
+The formula to calculate a big enough sample relies on the concept of effect size: what is the minimum difference you want to be able to detect (and that makes business sense)? It could be, for instance, a difference of at least 0.05 percentage point, bringing an existing conversion rate of 0.1% up to 0.15%.
+
+### Requires Samples
+We need a sufficiently large sample size. The formula to calculate the sample size uses the significance level (alpha), the power level (1-beta) and the effect size (ES). You can find a very good explanation on how the formula is derived here (https://online.stat.psu.edu/stat415/lesson/25/25.3)
