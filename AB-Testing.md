@@ -27,3 +27,6 @@ The formula to calculate a big enough sample relies on the concept of effect siz
 
 ### Required Samples
 We need a sufficiently large sample size to ensure our hypothesis test has sufficient power. The formula to calculate the sample size uses the significance level (alpha), the power level (1-beta) and the effect size (ES). An online calculator is available here: https://www.evanmiller.org/ab-testing/sample-size.html
+
+### A/A testing
+What is A/A testing and why should you care? A/A testing is basically running the same version of a website, banner ad or email copy twice within a test design to assess the randomisation process and the tools you are using. The users in each group see the same thing but you want to compare the results and see if the difference in performance can be attributed to chance. If the differences are statistically significant it could reflect issues with your test design or processes that you’ll have to investigate. It is also worth noting that on average you should expect to see false positives in roughly 5% of the cases if your significance level (alpha) is 5%.
