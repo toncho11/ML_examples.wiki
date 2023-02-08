@@ -26,4 +26,4 @@ A Type II error is not rejecting the null hypothesis when we actually should. In
 The formula to calculate a big enough sample relies on the concept of effect size: what is the minimum difference you want to be able to detect (and that makes business sense)? It could be, for instance, a difference of at least 0.05 percentage point, bringing an existing conversion rate of 0.1% up to 0.15%.
 
 ### Required Samples
-We need a sufficiently large sample size to ensure our hypothesis test has sufficient power. The formula to calculate the sample size uses the significance level (alpha), the power level (1-beta) and the effect size (ES). You can find a very good explanation on how the formula is derived here (https://online.stat.psu.edu/stat415/lesson/25/25.3)
+We need a sufficiently large sample size to ensure our hypothesis test has sufficient power. The formula to calculate the sample size uses the significance level (alpha), the power level (1-beta) and the effect size (ES). An online calculator is available here: https://www.evanmiller.org/ab-testing/sample-size.html
