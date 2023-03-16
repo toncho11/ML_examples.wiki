@@ -21,5 +21,5 @@ There are other kinds of models called **auto-regressive** (eg. GPT), which are 
 * BERT with a few hundred million parameters
 * GPT-like models which have several billion parameters
 
-### In-context or few-shot learning through prompt design. 
-So, instead of fine-tuning the model with a hundred or thousand input texts, the model just takes a few task-specific examples (<10 usually) as input, and then quickly figures out how to perform well on that task. Note that in this process, there is no update of the model weight that happens! No backpropagation and no gradient descent!
+### In-Context Learning
+In-context or few-shot learning through prompt design is the process of fine-tuning the model with a hundred or thousand input texts, the model just takes a few task-specific examples (<10 usually) as input, and then quickly figures out how to perform well on that task. Note that in this process, there is no update of the model weight that happens! No backpropagation and no gradient descent!
