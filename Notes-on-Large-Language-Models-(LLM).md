@@ -9,6 +9,7 @@ In terms of NLP tasks:
 * sentence classification
 * named entity recognition
 * summarization
+* masked language modeling
 * many more ...
 
 ### What is PLM?
