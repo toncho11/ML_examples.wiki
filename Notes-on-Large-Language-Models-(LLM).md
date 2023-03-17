@@ -25,9 +25,9 @@ Comparison of the number of parameters in both types of models:
 * BERT with a few hundred million parameters (MLM)
 * GPT-like models which have several billion parameters (AR)
 
-### What us fine-tuning?
+### What is fine-tuning?
 
-There are two types of fine-tuning: task oriented and domain adaptation:
+It is also commonly referred to as **transfer learning**. There are two types of fine-tuning: **task oriented** and **domain adaptation**:
 * For many NLP applications involving Transformer models, you can simply take a pretrained model from the Hugging Face Hub and fine-tune it directly on your data for the task at hand. Provided that the corpus used for pretraining is not too different from the corpus used for fine-tuning, transfer learning will usually produce good results. 
 * However, there are a few cases where you’ll want to first fine-tune the language models on your data, before training a task-specific head. For example, if your dataset contains legal contracts or scientific articles, a vanilla Transformer model like BERT will typically treat the domain-specific words in your corpus as rare tokens, and the resulting performance may be less than satisfactory. By fine-tuning the language model on in-domain data you can boost the performance. This process of fine-tuning a pretrained language model on in-domain data is usually called domain adaptation.
 
