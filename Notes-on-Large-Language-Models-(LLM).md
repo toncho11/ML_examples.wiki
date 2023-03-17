@@ -14,14 +14,11 @@ In terms of NLP tasks:
 
 ### What are the types of language modelling?
 
+Explanation 1:
 * Masked language modeling predicts a masked token in a sequence, and the model can attend to tokens bidirectionally. This means the model has full access to the tokens on the left and right. Masked language modeling is great for tasks that require a good contextual understanding of an entire sequence. BERT is an example of a masked language model.
 * **Causal language models** are frequently used for text generation. You can use these models for creative applications like choosing your own text adventure or an intelligent coding assistant like Copilot or CodeParrot. Causal language modeling predicts the next token in a sequence of tokens, and the model can only attend to tokens on the left. This means the model cannot see future tokens. GPT-2 is an example of a causal language model.
 
-### What is PLM?
-PLM stands for pre-trained language models.
-
-### What is pre-training?
-
+Explanation 2:
 There are two types of models: Masked Language Model MLM (**Masked Language Model**) and AR (**Auto-Regressive**)
 * MLM is used by bi-directional models like BERT, in which a certain percentage of words in the training set are masked, and the task of the model is to predict these missing words. Note that in this task, the model can see the words preceding as well as succeeding the missing word and thats why its called bi-directional. For pre-training BERT, another task called Next Sentence Prediction (NSP) was also used, but researchers have found its utility to be marginal and MLM being good enough for all practical purposes.
 * An example of auto-regressive model is GPT. These models are uni-directional (one directional) and they are trained to predict the next word without seeing the succeeding ones. This is because these auto-regressive models are specifically designed for better language generation, which makes it necessary for the model to be pre-trained in a uni-directional manner.
@@ -29,6 +26,9 @@ There are two types of models: Masked Language Model MLM (**Masked Language Mode
 Comparison of the number of parameters in both types of models:
 * BERT with a few hundred million parameters (MLM)
 * GPT-like models which have several billion parameters (AR)
+
+### What is PLM?
+PLM stands for pre-trained language models.
 
 ### What is fine-tuning?
 
