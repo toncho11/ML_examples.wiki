@@ -15,7 +15,7 @@ In terms of NLP tasks:
 ### What is PLM?
 PLM stands for pre-trained language models.
 
-### What is pre-training
+### What is pre-training?
 
 There are two types of models: Masked Language Model MLM (**Masked Language Model**) and AR (**Auto-Regressive**)
 * MLM is used by bi-directional models like BERT, in which a certain percentage of words in the training set are masked, and the task of the model is to predict these missing words. Note that in this task, the model can see the words preceding as well as succeeding the missing word and thats why its called bi-directional. For pre-training BERT, another task called Next Sentence Prediction (NSP) was also used, but researchers have found its utility to be marginal and MLM being good enough for all practical purposes.
@@ -25,10 +25,10 @@ Comparison of the number of parameters in both types of models:
 * BERT with a few hundred million parameters (MLM)
 * GPT-like models which have several billion parameters (AR)
 
-### Fine-Tuning
+### What us fine-tuning?
 There are two types of fine-tuning: task oriented and domain adaptation:
 * For many NLP applications involving Transformer models, you can simply take a pretrained model from the Hugging Face Hub and fine-tune it directly on your data for the task at hand. Provided that the corpus used for pretraining is not too different from the corpus used for fine-tuning, transfer learning will usually produce good results. 
 * However, there are a few cases where you’ll want to first fine-tune the language models on your data, before training a task-specific head. For example, if your dataset contains legal contracts or scientific articles, a vanilla Transformer model like BERT will typically treat the domain-specific words in your corpus as rare tokens, and the resulting performance may be less than satisfactory. By fine-tuning the language model on in-domain data you can boost the performance. This process of fine-tuning a pretrained language model on in-domain data is usually called domain adaptation.
 
-### In-Context Learning
+### What is in-context learning?
 In-context or few-shot learning through prompt design is the process of fine-tuning a model with a hundred or thousand input texts, the model just takes a few task-specific examples (<10 usually) as input, and then quickly figures out how to perform well on that task. Note that in this process, there is no update of the model weight that happens! No backpropagation and no gradient descent! Researchers have suggested that GPT-like models do some kind of Bayesian inference using the prompts. In simple words, using just a few examples, the model is able to figure out the context of the task, and then it makes the prediction using this information.
