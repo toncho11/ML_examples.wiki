@@ -1,6 +1,6 @@
 ### LLM are often used for:
 
-In terms of dialogs:
+In terms of dialog:
 * task-oriented dialog
 * conversational question answering
 * open domain dialog
@@ -8,6 +8,8 @@ In terms of dialogs:
 In terms of NLP tasks:
 * sentence classification
 * named entity recognition
+* summarization
+* many more ...
 
 ### What is PLM?
 PLM stands for pre-trained language models
