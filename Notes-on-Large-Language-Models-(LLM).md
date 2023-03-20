@@ -47,3 +47,5 @@ Prompting can be separated 3 categories (although not necessarily):
 * instruction: "Write a sentence", "Write a resume on the subject of ..."
 * examples for few-shot learning - the model will take cues from the writing style and try to use the same style of writing 
 * context stuffing - these are specific details such as name, materials or places to be used in the output generation
+
+At its base LLM do a word prediction trying to complete a phrase. This means that even the instructions we give can be taken as a text to be completed instead of producing the desired result. In such case you need to specify the instruction more clearly.
