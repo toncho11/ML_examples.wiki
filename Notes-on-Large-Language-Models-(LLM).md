@@ -49,3 +49,15 @@ Prompting can be separated 3 categories (although not necessarily):
 * context stuffing - these are specific details such as name, materials or places to be used in the output generation
 
 At its base LLM do a word prediction trying to complete a phrase. This means that even the instructions we give can be taken as a text to be completed instead of producing the desired result. In such case you need to specify the instruction more clearly.
+
+An example using Cohere Playgroud:
+
+`Name: Peter`
+`Age: 38`
+`Occupation: doctor`
+`Description: Answer the question "What is your name?"`
+
+And the output is:
+`My name is Peter.`
+
+Note how the first 3 lines are the context stuffing and the last line is the instruction.
