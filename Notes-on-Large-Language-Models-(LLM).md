@@ -50,7 +50,7 @@ Prompting can be separated 3 categories (although not necessarily):
 
 At its base LLM do a word prediction trying to complete a phrase. This means that even the instructions we give can be taken as a text to be completed instead of producing the desired result. In such case you need to specify the instruction more clearly.
 
-An example using Cohere Playgroud:
+An example using [Cohere Playground](https://dashboard.cohere.ai/playground/generate):
 
 `Name: Peter`
 `Age: 38`
