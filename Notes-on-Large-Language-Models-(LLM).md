@@ -42,3 +42,8 @@ Few-Shot learning (LSL) is where we prompt the model with a few examples so that
 ### What is prompting?
 
 Prompt is where you can describe to the model what you want it to do. It like giving somebody an instruction. For example, we can give the instruction “Write a sentence using the word ocean” and it can respond with: “The ocean is vast and beautiful.”
+
+Prompting can be separated 3 categories (although not necessarily):
+* instruction: "Write a sentence", "Write a resume on the subject of ..."
+* examples for few-shot learning - the model will take cues from the writing style and try to use the same style of writing 
+* context stuffing - these are specific details such as name, materials or places to be used in the output generation
