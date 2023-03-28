@@ -22,3 +22,4 @@
    * C++ [code](https://github.com/antimatter15/alpaca.cpp)
      * [model and weights for Alpaca](https://github.com/antimatter15/alpaca.cpp/releases/tag/81bd894)
    * [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) - code and documentation to train Stanford's Alpaca models, and generate the data
+   * Alpaca-LoRA [LORA: LOW-RANK ADAPTATION OF LARGE LANGUAGE MODELS](https://arxiv.org/pdf/2106.09685.pdf)
