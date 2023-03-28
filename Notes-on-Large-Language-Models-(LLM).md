@@ -52,12 +52,13 @@ At its base LLM do a word prediction trying to complete a phrase. This means tha
 
 An example using [Cohere Playground](https://dashboard.cohere.ai/playground/generate):
 
-`Name: Peter`
-`Age: 38`
-`Occupation: doctor`
-`Description: Answer the question "What is your name?"`
-
+'''
+Name: Peter
+Age: 38
+Occupation: doctor
+Description: Answer the question "What is your name?"
+'''
 And the output is:
-`My name is Peter.`
+'''My name is Peter.'''
 
 Note how the first 3 lines are the context stuffing and the last line is the instruction.
