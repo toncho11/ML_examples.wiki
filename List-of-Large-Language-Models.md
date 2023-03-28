@@ -10,8 +10,10 @@
    * downloadable
    * an auto-regressive language model
    * [chat bot example](https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama)
+     * [LLaMA model](https://github.com/facebookresearch/llama)
+     * download the [model weights and tokenizer](https://docs.google.com/forms/d/e/1FAIpQLSfqNECQnMkycAp2jP4Z9TFX0cGR4uf7b_fBxjY_OjhJILlKGA/viewform)
    * Using C++ [code](https://github.com/ggerganov/llama.cpp)
-     * you need the original LLaMA model weights (might be a problem obtaining these)
+     * you need the original LLaMA model weights
 * LLaMA Alpaca - uses the LLAMA model but fine tuned with different weights
    * Good [video](https://www.youtube.com/watch?v=OLg2BKhwaSc&t=6s&ab_channel=GaryExplains)
    * C++ [code](https://github.com/antimatter15/alpaca.cpp)
