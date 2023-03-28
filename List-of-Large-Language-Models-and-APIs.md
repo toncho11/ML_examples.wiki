@@ -1,7 +1,7 @@
 * [cohere](https://dashboard.cohere.ai/playground/generate) API - trial / paid
    * it provides straight forward context stuffing / few shot learning
    * no model download
-* OpneAI provides API for GPT3 - trail / paid, Python API available
+* OpneAI provides Python API for GPT3 - trail / paid
    * [example code for fine-tuning](https://github.com/toncho11/ML_examples/blob/main/OpenAI/FineTuneGPT3.py)
    * no model download
 * GODEL - downloadable and usable with Hugging Face
