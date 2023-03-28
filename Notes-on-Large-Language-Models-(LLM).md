@@ -62,3 +62,6 @@ And the output is:
 `My name is Peter.`
 
 Note how the first 3 lines are the context stuffing and the last line is the instruction.
+
+### What is RLHF training?
+At a high-level, reinforcement learning with human feedback (RLHF) is a technique for training large language models that has been critical to OpenAI's ChatGPT and InstructGPT models, Anthropic's Claude, and more. RLHF enables training LLMs to understand instructions and generate helpful responses.
