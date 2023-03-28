@@ -9,6 +9,9 @@
    * LLaMA is a series of large language models from 7B to 65B parameters, trained by Meta AI. They train for longer on more data and show that something like gpt-3 can be outperformed by significantly smaller models when trained like this.
    * downloadable
    * an auto-regressive language model
+   * [how to use with Hugging Face](https://huggingface.co/docs/transformers/main/model_doc/llama)
+     * download the [model weights and tokenizer](https://docs.google.com/forms/d/e/1FAIpQLSfqNECQnMkycAp2jP4Z9TFX0cGR4uf7b_fBxjY_OjhJILlKGA/viewform)
+     * then you need to convert them to Huggign Face's own format with a script
    * [chat bot example](https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama)
      * [LLaMA model](https://github.com/facebookresearch/llama)
      * download the [model weights and tokenizer](https://docs.google.com/forms/d/e/1FAIpQLSfqNECQnMkycAp2jP4Z9TFX0cGR4uf7b_fBxjY_OjhJILlKGA/viewform)
