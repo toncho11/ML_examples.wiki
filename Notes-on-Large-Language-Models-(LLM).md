@@ -12,6 +12,8 @@ In terms of NLP tasks:
 * masked language modeling
 * many more ...
 
+Related page: [list of LLMs](https://github.com/toncho11/ML_examples/wiki/List-of-Large-Language-Models)
+
 ### What are the types of language modelling?
 
 * Masked language modeling (MLM) predicts a masked token in a sequence, and the model can attend to tokens bidirectionally. This means the model has full access to the tokens on the left and right. Masked language modeling is great for tasks that require a good contextual understanding of an entire sequence. MLM is used by bi-directional models like BERT, in which a certain percentage of words in the training set are masked, and the task of the model is to predict these missing words. Note that in this task, the model can see the words preceding as well as succeeding the missing word and that's why its called bi-directional. For pre-training BERT, another task called Next Sentence Prediction (NSP) was also used, but researchers have found its utility to be marginal and MLM being good enough for all practical purposes.
