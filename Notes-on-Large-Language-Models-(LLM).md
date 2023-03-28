@@ -25,7 +25,7 @@ Comparison of the number of parameters in both types of models:
 * GPT-like models which have several billion parameters (AR)
 
 ### What is PLM?
-PLM stands for pre-trained language models.
+"PLM" stands for pre-trained language models.
 
 ### What is fine-tuning?
 
