@@ -16,4 +16,4 @@
    * Good [video](https://www.youtube.com/watch?v=OLg2BKhwaSc&t=6s&ab_channel=GaryExplains)
    * C++ [code](https://github.com/antimatter15/alpaca.cpp)
      * [model and weights for Alpaca](https://github.com/antimatter15/alpaca.cpp/releases/tag/81bd894)
-   * [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) - code and documentation to train Stanford's Alpaca models, and generate the data.
+   * [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) - code and documentation to train Stanford's Alpaca models, and generate the data
