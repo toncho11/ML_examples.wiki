@@ -1,0 +1,19 @@
+* [cohere](https://dashboard.cohere.ai/playground/generate) API - trial / paid
+   * it provides straight forward context stuffing / few shot learning
+   * no model download
+* OpneAI provides API for GPT3 - trail / paid, Python API available
+   * [example code for fine-tuning](https://github.com/toncho11/ML_examples/blob/main/OpenAI/FineTuneGPT3.py)
+   * no model download
+* GODEL - downloadable and usable with Hugging Face
+* LLaMA 65 billion model from Meta AI
+   * LLaMA is a series of large language models from 7B to 65B parameters, trained by Meta AI. They train for longer on more data and show that something like gpt-3 can be outperformed by significantly smaller models when trained like this.
+   * downloadable
+   * an auto-regressive language model
+   * [chat bot example](https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama)
+   * Using C++ [code](https://github.com/ggerganov/llama.cpp)
+     * you need the original LLaMA model weights (might be a problem obtaining these)
+* LLaMA Alpaca - uses the LLAMA model but fine tuned with different weights
+   * Good [video](https://www.youtube.com/watch?v=OLg2BKhwaSc&t=6s&ab_channel=GaryExplains)
+   * C++ [code](https://github.com/antimatter15/alpaca.cpp)
+     * [model and weights for Alpaca](https://github.com/antimatter15/alpaca.cpp/releases/tag/81bd894)
+   * [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) - code and documentation to train Stanford's Alpaca models, and generate the data.
