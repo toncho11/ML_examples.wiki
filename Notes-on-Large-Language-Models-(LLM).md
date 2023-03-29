@@ -75,5 +75,6 @@ Under federated learning, multiple people remotely share their data to collabora
   * Grounded - is the linking of concepts to context and within NLP context is often a knowledge base, images or conversation
   * Instruct GPT - is a powerful tool that allows users to fine-tune the language generation capabilities of the GPT (Generative Pre-trained Transformer) model. Developed by OpenAI, Instruct GPT allows users to train the model on specific tasks and generate text that is tailored to their specific needs.
     * Example:
-       ```Correct spelling and grammar from the following text.
+       ```
+       Correct spelling and grammar from the following text.
        I do not wan to go```
