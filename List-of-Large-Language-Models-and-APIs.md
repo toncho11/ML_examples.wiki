@@ -28,5 +28,6 @@
 * EleutherAI
    * GPT-Neo 2.7B is a transformer model designed using EleutherAI's replication of the GPT-3 architecture
    * [GPT-Neo 2.7B is available on HuggingFace](https://huggingface.co/EleutherAI/gpt-neo-2.7B)
+* [GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B) - a good example of a very capable model that only works correctly with few-shot learning
 * NLP Cloud
-  * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html). GPT-J is a good example of a very capable model that only works correctly with few-shot learning.
+  * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html). 
