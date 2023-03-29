@@ -24,3 +24,6 @@
    * [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) - code and documentation to train Stanford's Alpaca models, and generate the data
    * Alpaca-LoRA [LORA: LOW-RANK ADAPTATION OF LARGE LANGUAGE MODELS](https://arxiv.org/pdf/2106.09685.pdf)
      * Chat bot service with [Alpaca-LoRA](https://github.com/deep-diver/Alpaca-LoRA-Serve)
+* EleutherAI
+   * GPT-Neo 2.7B is a transformer model designed using EleutherAI's replication of the GPT-3 architecture
+   * [GPT-Neo 2.7B is available on HuggingFace](https://huggingface.co/EleutherAI/gpt-neo-2.7B)
