@@ -27,4 +27,4 @@
      * Chat bot service with [Alpaca-LoRA](https://github.com/deep-diver/Alpaca-LoRA-Serve)
 * GPT-Neo 2.7B - a transformer model designed using [EleutherAI](https://www.eleuther.ai/)'s replication of the GPT-3 architecture. The model [is available on HuggingFace](https://huggingface.co/EleutherAI/gpt-neo-2.7B). Although it can be used for different tasks, the model is best at what it was pretrained for, which is generating texts from a prompt.
 * [GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B) - a good example of a very capable model that only works correctly with few-shot learning. GPT-J 6B was trained on [the Pile](https://pile.eleuther.ai/), a large-scale curated dataset created by [EleutherAI](https://www.eleuther.ai/).
-  * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html) has been produced by NLP Cloud.
+  * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html) has been produced by NLP Cloud. The model is heavy and standard laptop might not be enough to run it.
