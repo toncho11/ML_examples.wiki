@@ -19,6 +19,8 @@
      * you need the original LLaMA model weights
 * LLaMA Alpaca - uses the LLAMA model but fine tuned with different weights
    * Good [video](https://www.youtube.com/watch?v=OLg2BKhwaSc&t=6s&ab_channel=GaryExplains)
+   * Stanford Alpaca team managed to come up with a state-of-the-art instruct model by fine-tuning Llama on a fairly small dataset (that was actually produced programatically by GPT-3).
+Here it is used with an instruction to correct spelling errors.
    * C++ [code](https://github.com/antimatter15/alpaca.cpp)
      * [model and weights for Alpaca](https://github.com/antimatter15/alpaca.cpp/releases/tag/81bd894)
    * [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) - code and documentation to train Stanford's Alpaca models, and generate the data
