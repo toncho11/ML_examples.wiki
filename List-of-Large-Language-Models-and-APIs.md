@@ -25,7 +25,6 @@
      * [model and weights for Alpaca](https://github.com/antimatter15/alpaca.cpp/releases/tag/81bd894)   
    * Alpaca-LoRA [LORA: LOW-RANK ADAPTATION OF LARGE LANGUAGE MODELS](https://arxiv.org/pdf/2106.09685.pdf)
      * Chat bot service with [Alpaca-LoRA](https://github.com/deep-diver/Alpaca-LoRA-Serve)
-* EleutherAI
-   * GPT-Neo 2.7B is a transformer model designed using EleutherAI's replication of the GPT-3 architecture. The model [is available on HuggingFace](https://huggingface.co/EleutherAI/gpt-neo-2.7B)
+* GPT-Neo 2.7B - a transformer model designed using EleutherAI's replication of the GPT-3 architecture. The model [is available on HuggingFace](https://huggingface.co/EleutherAI/gpt-neo-2.7B). It is produced by EleutherAI.
 * [GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B) - a good example of a very capable model that only works correctly with few-shot learning. GPT-J 6B was trained on [the Pile](https://pile.eleuther.ai/), a large-scale curated dataset created by [EleutherAI](https://www.eleuther.ai/).
   * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html) has been produced by NLP Cloud.
