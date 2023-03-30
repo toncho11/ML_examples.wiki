@@ -14,7 +14,7 @@ It depends on your objective.
 
 ### Quality of the model
 
-### Which model
+### Which model?
 The following have been selected to be downloadable, (rather) executable on a local computer, no API models with good generative qualities. 
 Please note that these models are also selected because they can potentially be used to construct more general chat bot - one that is not so domain or task oriented.
 
