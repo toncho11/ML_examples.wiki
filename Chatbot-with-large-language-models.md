@@ -1,4 +1,4 @@
-If you want to build a chat bot using the very popular large language models (LLM) there are several things to consider:
+If you want to build a chat bot using the very popular large language models (LLM) there are several important factors to consider.
 
 ### Limitations of the model (or not)
   * is it downloadable and executable locally
