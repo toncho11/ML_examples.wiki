@@ -18,6 +18,7 @@ It depends on your objective.
 The following have been selected to be downloadable, (rather) executable on a local computer, no API models with good generative qualities. 
 Please note that these models are also selected because they can potentially be used to construct more general chat bot - one that is not so domain or task oriented.
 
+  * GODEL 
   * LLAMA
   * LLAMA with Alpaca-LoRA
   * GPT-J
