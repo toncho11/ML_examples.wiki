@@ -20,5 +20,8 @@ Please note that these models are also selected because they can potentially be 
 
   * GODEL 
   * LLAMA - [chat bot example](https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama)
-  * LLAMA with Alpaca-LoRA - [chat bot example](https://github.com/deep-diver/Alpaca-LoRA-Serve)
+  * LLAMA with Alpaca-LoRA 
+    * [chat bot example](https://github.com/deep-diver/Alpaca-LoRA-Serve)
+    * Sample code: https://github.com/toncho11/ML_examples/blob/main/Transformers/HuggingFace/ChatBots/ChatBotAlpacaLoraFromStanfordConsole.py
+    * Runs very slowly on CPU for inference. Problems when running on Windows and with 4GB GPU
   * GPT-J - [chat bot example](https://github.com/machaao/gpt-j-chatbot) 
