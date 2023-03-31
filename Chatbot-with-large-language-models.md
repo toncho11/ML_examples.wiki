@@ -19,6 +19,6 @@ The following have been selected to be downloadable, (rather) executable on a lo
 Please note that these models are also selected because they can potentially be used to construct more general chat bot - one that is not so domain or task oriented.
 
   * GODEL 
-  * LLAMA
-  * LLAMA with Alpaca-LoRA
-  * GPT-J
+  * LLAMA - [chat bot example](https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama)
+  * LLAMA with Alpaca-LoRA - [chat bot example](https://github.com/deep-diver/Alpaca-LoRA-Serve)
+  * GPT-J - [chat bot example](https://github.com/machaao/gpt-j-chatbot) 
