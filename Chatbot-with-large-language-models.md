@@ -27,7 +27,9 @@ Please note that these models are also selected because they can potentially be 
     * [chat bot example](https://github.com/deep-diver/Alpaca-LoRA-Serve)
     * [example console code](https://github.com/toncho11/ML_examples/blob/main/Transformers/HuggingFace/ChatBots/ChatBotAlpacaLoraFromStanfordConsole.py)
     * [example notebook](https://github.com/toncho11/ML_examples/blob/main/Transformers/HuggingFace/ChatBots/ChatBotAlpacaLoraNotebook.ipynb) that can be used on Google Colab with GPU 
-    
-  * GPT-J - [chat bot example](https://github.com/machaao/gpt-j-chatbot) 
+  * GPT4ALL 
+    * [code](https://github.com/nomic-ai/gpt4all)
+  * GPT-J - [chat bot example](https://github.com/machaao/gpt-j-chatbot)
+    * requires API keys
 
 [Full list of LLM](https://github.com/toncho11/ML_examples/wiki/List-of-Large-Language-Models-and-APIs)
