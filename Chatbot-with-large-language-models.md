@@ -28,7 +28,8 @@ Please note that these models are also selected because they can potentially be 
     * [example console code](https://github.com/toncho11/ML_examples/blob/main/Transformers/HuggingFace/ChatBots/ChatBotAlpacaLoraFromStanfordConsole.py)
     * [example notebook](https://github.com/toncho11/ML_examples/blob/main/Transformers/HuggingFace/ChatBots/ChatBotAlpacaLoraNotebook.ipynb) that can be used on Google Colab with GPU 
   * GPT4ALL 
-    * [code](https://github.com/nomic-ai/gpt4all)
+    * [code C++](https://github.com/nomic-ai/gpt4all)
+    * [code Python](https://github.com/nomic-ai/pyllamacpp)
   * GPT-J - [chat bot example](https://github.com/machaao/gpt-j-chatbot)
     * requires API keys
 
