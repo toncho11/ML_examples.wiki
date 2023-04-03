@@ -23,7 +23,7 @@
      * [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) - code and documentation to train Stanford's Alpaca models, and generate the data
    * C++ [code](https://github.com/antimatter15/alpaca.cpp)
      * [model and weights for Alpaca](https://github.com/antimatter15/alpaca.cpp/releases/tag/81bd894)  
-     * runs on CPU only, has good memory requirements and it compiles on Windows as well 
+     * runs on CPU only, requires 4GB of RAM and it compiles on Windows as well 
    * Alpaca-LoRA - is a 7B-parameter LLaMA model finetuned to follow instructions. It is trained on the [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca) dataset and makes use of the Huggingface LLaMA implementation. 
      * article [LORA: LOW-RANK ADAPTATION OF LARGE LANGUAGE MODELS](https://arxiv.org/pdf/2106.09685.pdf)
      * Chat bot service with [Alpaca-LoRA](https://github.com/deep-diver/Alpaca-LoRA-Serve)
