@@ -32,5 +32,7 @@
   * [Chat bot with GPT-J](https://github.com/machaao/gpt-j-chatbot) 
   * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html) has been produced by NLP Cloud. The model is heavy and standard laptop might not be enough to run it.
 * DOLLY - Databricks’ Dolly is a large language model that fine-tuned the ([GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B)) on a focused corpus of 50k records ([Stanford Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html)) and produced high quality instruction following behavior not characteristic of the foundation model on which it is based.
+* GPT4ALL 
+  * [code](https://github.com/nomic-ai/gpt4all)
 
 Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing).
