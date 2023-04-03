@@ -28,3 +28,5 @@ Please note that these models are also selected because they can potentially be 
     * [example notebook](https://github.com/toncho11/ML_examples/blob/main/Transformers/HuggingFace/ChatBots/ChatBotAlpacaLoraNotebook.ipynb) that can be used on Google Colab with GPU 
     * Runs very slowly on CPU for inference. Problems when running on Windows and with 4GB GPU
   * GPT-J - [chat bot example](https://github.com/machaao/gpt-j-chatbot) 
+
+[Full list of LLM](https://github.com/toncho11/ML_examples/wiki/List-of-Large-Language-Models-and-APIs)
