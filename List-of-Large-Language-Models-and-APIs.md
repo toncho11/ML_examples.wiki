@@ -1,3 +1,5 @@
+### Models
+
 * [cohere](https://dashboard.cohere.ai/playground/generate) API - trial / paid
    * it provides straight forward context stuffing / few shot learning
    * no model download
@@ -35,4 +37,6 @@
 * GPT4ALL 
   * [code](https://github.com/nomic-ai/gpt4all)
 
-Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing).
+### Tools
+* Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
+* [openplayground](https://github.com/nat/openplayground) - An LLM playground you can run on your laptop.
