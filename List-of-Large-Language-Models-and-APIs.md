@@ -39,6 +39,8 @@
 * [Vicuna-13B](https://vicuna.lmsys.org/) - an open-source chatbot trained by fine-tuning LLaMA on user-shared conversations collected from ShareGPT
   * [description](https://www.marktechpost.com/2023/04/02/meet-vicuna-an-open-source-chatbot-that-achieves-90-chatgpt-quality-and-is-based-on-llama-13b/)
   * [code github](https://github.com/lm-sys/FastChat)
+  * requires you to first get the original weights from Facebook of LLaMA and then you need to apply a delta with weights provided by Vicuna. They provided a script that does apply the delta and converts the weights to the latest Hugging Face format.
+  * Current version is 13B, 7B is not available. It requires either 60 GB of RAM or 28 GB of GPU.
 
 # Tools
 * Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
