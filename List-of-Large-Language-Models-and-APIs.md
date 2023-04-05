@@ -37,6 +37,7 @@
 * GPT4ALL 
   * [code](https://github.com/nomic-ai/gpt4all) - Demo, data and code to train an assistant-style large language model with ~800k GPT-3.5-Turbo Generations based on LLaMa
 * [Vicuna-13B](https://vicuna.lmsys.org/) - an open-source chatbot trained by fine-tuning LLaMA on user-shared conversations collected from ShareGPT
+  * [code github](https://github.com/lm-sys/FastChat)
 
 # Tools
 * Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
