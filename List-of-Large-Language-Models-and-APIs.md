@@ -36,6 +36,7 @@
 * DOLLY - Databricks’ Dolly is a large language model that fine-tuned the ([GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B)) on a focused corpus of 50k records ([Stanford Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html)) and produced high quality instruction following behavior not characteristic of the foundation model on which it is based.
 * GPT4ALL 
   * [code](https://github.com/nomic-ai/gpt4all) - Demo, data and code to train an assistant-style large language model with ~800k GPT-3.5-Turbo Generations based on LLaMa
+  * [Vicuna-13B](https://vicuna.lmsys.org/) - an open-source chatbot trained by fine-tuning LLaMA on user-shared conversations collected from ShareGPT
 
 # Tools
 * Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
