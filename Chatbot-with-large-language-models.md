@@ -10,13 +10,9 @@ If you want to build a chat bot using the very popular large language models (LL
   * generative 
   * generative instruct model
 
-It depends on your objective.
-
-### Quality of the model
-
 ### Which model?
 The following have been selected to be downloadable, (rather) executable on a local computer, no API models with good generative qualities. 
-Please note that these models are also selected because they can potentially be used to construct more general chat bot - one that is not so domain or task oriented.
+Please note that these models are also selected because they can potentially be used to construct more general chat bot - one that is not so domain or task oriented. One should also consider the number of parameters and experiment with every model of interest.
 
   * GODEL 
   * LLAMA - [chat bot example](https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama)
