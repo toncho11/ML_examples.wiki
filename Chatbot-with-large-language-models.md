@@ -29,5 +29,6 @@ Please note that these models are also selected because they can potentially be 
   * GPT-J - [chat bot example](https://github.com/machaao/gpt-j-chatbot)
     * requires API keys
   * [FastChat](https://github.com/lm-sys/FastChat) - An open platform for training, serving, and evaluating large language model based chatbots
+    * It uses the LLM [Vicuna-13B](https://vicuna.lmsys.org/)
 
 [Full list of LLM](https://github.com/toncho11/ML_examples/wiki/List-of-Large-Language-Models-and-APIs)
