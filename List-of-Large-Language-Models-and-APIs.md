@@ -52,3 +52,5 @@
 # Tools
 * Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
 * [openplayground](https://github.com/nat/openplayground) - An LLM playground you can run on your laptop.
+
+[Timeline of Open and Proprietary Large Language Models](https://www.nextbigfuture.com/2023/04/timeline-of-open-and-proprietary-large-language-models.html)
