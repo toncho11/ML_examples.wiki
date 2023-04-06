@@ -45,6 +45,7 @@
 * Baize
   * It uses ChatGPT to engage in a conversation with itself in order to automatically generate a high-quality multi-turn chat corpus. It fine-tuned Meta’s open-source large language model, LLaMA, resulting in a new model called Baize. This open-source chat model has exceptional performance and can function with just one GPU
   * [paper](https://arxiv.org/pdf/2304.01196.pdf), [github](https://github.com/project-baize/baize-chatbot), [demo](https://huggingface.co/spaces/project-baize/baize-lora-7B)
+  * [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/) - dialog fine tuned
 
 # Tools
 * Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
