@@ -48,6 +48,7 @@
 * [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/)
   * again based LLaMA 
   * dialog fine tuned
+* [ChatGLM](https://huggingface.co/spaces/multimodalart/ChatGLM-6B)
 
 # Tools
 * Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
