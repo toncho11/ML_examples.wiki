@@ -55,3 +55,5 @@
 * [openplayground](https://github.com/nat/openplayground) - An LLM playground you can run on your laptop.
 
 [Timeline of Open and Proprietary Large Language Models](https://www.nextbigfuture.com/2023/04/timeline-of-open-and-proprietary-large-language-models.html)
+
+https://chat.lmsys.org/
