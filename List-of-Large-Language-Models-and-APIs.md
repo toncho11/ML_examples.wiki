@@ -48,6 +48,7 @@
 * [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/) - a chatbot trained by fine-tuning Meta’s [LLaMA](https://ai.facebook.com/blog/large-language-model-llama-meta-ai/) on dialogue data gathered from the web
   * again based on LLaMA 
   * dialog fine tuned
+  * trained with [EasyLM](https://github.com/young-geng/EasyLM)
 * [ChatGLM](https://huggingface.co/spaces/multimodalart/ChatGLM-6B)
 
 # Tools
