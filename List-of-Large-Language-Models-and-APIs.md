@@ -35,6 +35,7 @@
   * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html) has been produced by NLP Cloud. The model is heavy and standard laptop might not be enough to run it.
     * [Available on Hugging Face](https://huggingface.co/nlpcloud/instruct-gpt-j-fp16)
 * DOLLY - Databricks’ Dolly is a large language model that fine-tuned the ([GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B)) on a focused corpus of 50k records ([Stanford Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html)) and produced high quality instruction following behavior not characteristic of the foundation model on which it is based.
+  * [6B version on Hugging Face](https://huggingface.co/databricks/dolly-v1-6b)
 * GPT4ALL 
   * [paper](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf)
   * [code](https://github.com/nomic-ai/gpt4all) - Demo, data and code to train an assistant-style large language model with ~800k GPT-3.5-Turbo Generations based on LLaMa
