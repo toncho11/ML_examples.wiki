@@ -33,6 +33,7 @@
 * [GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B) - a good example of a very capable model that only works correctly with few-shot learning. GPT-J 6B was trained on [the Pile](https://pile.eleuther.ai/), a large-scale curated dataset created by [EleutherAI](https://www.eleuther.ai/).
   * [Chat bot with GPT-J](https://github.com/machaao/gpt-j-chatbot) - although it runs on your local machine it still requires an API key from MessengerX.io
   * [An Instruct Version Of GPT-J Using Stanford Alpaca's Dataset](https://nlpcloud.com/instruct-version-of-gpt-j-using-stanford-alpaca-dataset.html) has been produced by NLP Cloud. The model is heavy and standard laptop might not be enough to run it.
+    * [Available on Hugging Face](https://huggingface.co/nlpcloud/instruct-gpt-j-fp16)
 * DOLLY - Databricks’ Dolly is a large language model that fine-tuned the ([GPT-J](https://huggingface.co/EleutherAI/gpt-j-6B)) on a focused corpus of 50k records ([Stanford Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html)) and produced high quality instruction following behavior not characteristic of the foundation model on which it is based.
 * GPT4ALL 
   * [paper](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf)
