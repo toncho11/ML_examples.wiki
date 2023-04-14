@@ -1,4 +1,4 @@
-Use this command on Windows to get the CUDA compute platform version.
+Use this console command to get the CUDA compute platform version. The command is available on Windows as well.
 
 `nvidia-smi`
 
