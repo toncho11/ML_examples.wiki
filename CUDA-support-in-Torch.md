@@ -4,7 +4,7 @@ Use this console command to get the CUDA compute platform version. The command i
 
 You will get the version in the top right corner in "CUDA version". For example 11.7
 
-Next got to https://pytorch.org and select your version of CUDA. Pytorch will generate a command for the installation similar to:
+Next go to https://pytorch.org and select your version of CUDA. Pytorch will generate a command for the installation similar to:
 
 `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu117`
 
