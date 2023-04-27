@@ -54,6 +54,10 @@
   * trained with [EasyLM](https://github.com/young-geng/EasyLM)
 * [ChatGLM](https://huggingface.co/spaces/multimodalart/ChatGLM-6B)
   * 6B
+* Hugging Chat
+  * [article](https://venturebeat.com/ai/hugging-face-launches-open-source-version-of-chatgpt-in-bid-to-battle-openai/)
+  * [30b model](https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b-xor)
+    * uses XOR weights on the original LLaMA weights
 
 # Tools
 * Models can be fine-tuned with [xTuring](https://github.com/stochasticai/xturing)
