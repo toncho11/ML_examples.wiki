@@ -7,4 +7,4 @@ Elasticsearch is a [search engine](https://en.wikipedia.org/wiki/Search_engine_(
 
 It is often used along side other products like Logstash (server-side data processing pipeline) and Kibana (for data visualization).
 
-It can be used with for many tasks. Check [Semantic Search using elasticsearch, openai, and LLM with langchain](https://dylancastillo.co/semantic-search-elasticsearch-openai-langchain/)
+It can be used with for many tasks. Check [Semantic Search using elasticsearch, openai, and LLM with langchain](https://dylancastillo.co/semantic-search-elasticsearch-openai-langchain/).
