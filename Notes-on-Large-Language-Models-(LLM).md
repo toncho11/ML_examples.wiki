@@ -39,7 +39,7 @@ In-context or few-shot learning (FSL) through prompt design is the process of fi
 
 Few-Shot Learning (FSL) is a Machine Learning framework that enables a pre-trained model to generalize over new categories of data (that the pre-trained model has not seen during training) using only a few labeled samples per class.
 
-Few-Shot learning (LSL) is where we prompt the model with a few examples so that it picks up on the pattern and style we’re going for.
+Few-Shot learning (FSL) is where we prompt the model with a few examples so that it picks up on the pattern and style we’re going for.
 
 ### What is prompting?
 
