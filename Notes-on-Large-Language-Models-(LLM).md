@@ -78,3 +78,7 @@ Under federated learning, multiple people remotely share their data to collabora
        ```
        Correct spelling and grammar from the following text.
        I do not wan to go```
+
+### Formats to store LLMs:
+  * GGUF - introduced by the llama.cpp team, is a replacement for GGML, fixes the problems of GGML
+  * GGML - older format
