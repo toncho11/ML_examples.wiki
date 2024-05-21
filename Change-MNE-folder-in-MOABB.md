@@ -1,4 +1,4 @@
-### This explains how to change the download folder in the Python packages [MNE](https://github.com/mne-tools/mne-python) and [MOABB](https://github.com/NeuroTechX/moabb)
+### This article explains how to change the download folder in the Python packages [MNE](https://github.com/mne-tools/mne-python) and [MOABB](https://github.com/NeuroTechX/moabb). Note that your default MNE folder will still be used for other tasks.
 
 For example you could have you databases already downloaded and cached at a specific location you would like to reuse or simply you do not have enough space on the drive where your current MNE folder is located.
 
