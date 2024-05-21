@@ -26,4 +26,7 @@ set_download_dir("/newlocation/")
 
 Notes:
 * `set_download_dir` is a MOABB wrapper for set_config('MNE_DATA','/path_to_my_new_data_directory/')
-* you need to check if you are specifying the "data" folder or the folder containing the "data" folder.
+* you need to check if you are specifying the "data" folder or the folder containing the "data" folder
+* once changed the new location will be used by all Python scripts (please check)
+
+I recommend first testing the folder changing script code before using it your main processing script. 
