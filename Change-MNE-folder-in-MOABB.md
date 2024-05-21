@@ -11,7 +11,7 @@ Example 1:
 ```
 from mne import get_config, set_config
 print("Change MNE folder")
-set_config('MNE_DATA', '/path_to_my_new_data_directory/')
+set_config('MNE_DATA', '/path_to_my_new_data_directory') #weibo2014 will be available as /path_to_my_new_data_directory/MNE-BIDS-weibo2014/sub-9
 new_path = get_config("MNE_DATA")
 print(f"The download directory is currently {new_path}")
 print("done change MNE folder") 
@@ -26,7 +26,7 @@ set_download_dir("/newlocation/")
 
 Notes:
 * `set_download_dir` is a MOABB wrapper for set_config('MNE_DATA','/path_to_my_new_data_directory/')
-* you need to check if you are specifying the "data" folder or the folder containing the "data" folder
-* once changed the new location will be used by all Python scripts (please check)
+* you need to check if you are specifying the "data" folder or the folder containing the "data" folder - example 1 and 2 can differ in this. When using `set_config` you specify the data folder itself (by default `c:\data\` and on Linux `~/mne_data/`)
+* once changed the new location will be used by all Python scripts (please check). 
 
 I recommend first testing the folder changing script code before using it in your main processing script. There can be bugs and inconsistencies in MNE and MOABB.
