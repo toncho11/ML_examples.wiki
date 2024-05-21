@@ -1,0 +1,20 @@
+This explains how to change the download folder in the python packages MNE and Python:
+
+It is important not to delete your old MNE folder. It will be still used for other functionalities such as storing the results from the execution of your pipelines. Otherwise you need to find a way to change the folder for these as well which is not documented. 
+
+Example 1:
+
+'''
+from mne import get_config, set_config
+print("Change MNE folder")
+set_config('MNE_DATA', '/mynewdirectory/')
+new_path = get_config("MNE_DATA")
+print(f"The download directory is currently {new_path}")
+print("done change MNE folder") 
+'''
+
+Example 2:
+
+from moabb.utils import set_download_dir
+set_download_dir("/mynewdirectory/")
+
