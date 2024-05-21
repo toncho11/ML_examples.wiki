@@ -2,7 +2,7 @@
 
 For example you could have you databases already downloaded and cached at a specific location you would like to reuse or simply you do not have enough space on the drive where your current MNE folder is located.
 
-On Windows the MNE folder is by default: `c:\data`
+On Windows the MNE folder is by default: `c:\data\` and on Linux `~/mne_data/`
 
 **It is important not to delete your old MNE folder.** It will still be used for other functionalities such as storing the results from the execution of your pipelines. Otherwise you need to find a way to change the folder for these as well which is not documented. 
 
