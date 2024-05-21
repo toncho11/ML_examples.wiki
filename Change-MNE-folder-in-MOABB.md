@@ -29,4 +29,4 @@ Notes:
 * you need to check if you are specifying the "data" folder or the folder containing the "data" folder
 * once changed the new location will be used by all Python scripts (please check)
 
-I recommend first testing the folder changing script code before using it your main processing script. 
+I recommend first testing the folder changing script code before using it your main processing script. There can be bugs and inconsistencies in MNE and MOABB.
