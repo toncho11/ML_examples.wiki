@@ -7,7 +7,7 @@ Example 1:
 ```
 from mne import get_config, set_config
 print("Change MNE folder")
-set_config('MNE_DATA', '/mynewdirectory/')
+set_config('MNE_DATA', '/path_to_my_new_data_directory/')
 new_path = get_config("MNE_DATA")
 print(f"The download directory is currently {new_path}")
 print("done change MNE folder") 
@@ -17,5 +17,9 @@ Example 2:
 
 ```
 from moabb.utils import set_download_dir
-set_download_dir("/mynewdirectory/")
+set_download_dir("/newlocation/")
 ```
+
+Notes:
+* `set_download_dir` is a MOABB wrapper for `set_config`
+* you need to check if you are specifying the "data" folder or the folder containing the "data" folder. In example 1 it is the "data" folder itself that contains all the downloaded databases directly.
