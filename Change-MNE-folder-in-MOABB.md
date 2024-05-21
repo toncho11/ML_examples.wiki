@@ -4,17 +4,18 @@ It is important not to delete your old MNE folder. It will be still used for oth
 
 Example 1:
 
-'''
+```
 from mne import get_config, set_config
 print("Change MNE folder")
 set_config('MNE_DATA', '/mynewdirectory/')
 new_path = get_config("MNE_DATA")
 print(f"The download directory is currently {new_path}")
 print("done change MNE folder") 
-'''
+```
 
 Example 2:
 
+```
 from moabb.utils import set_download_dir
 set_download_dir("/mynewdirectory/")
-
+```
