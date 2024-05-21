@@ -21,5 +21,5 @@ set_download_dir("/newlocation/")
 ```
 
 Notes:
-* `set_download_dir` is a MOABB wrapper for `set_config`
-* you need to check if you are specifying the "data" folder or the folder containing the "data" folder. In example 1 it is the "data" folder itself that contains all the downloaded databases directly.
+* `set_download_dir` is a MOABB wrapper for set_config('MNE_DATA','/path_to_my_new_data_directory/')
+* you need to check if you are specifying the "data" folder or the folder containing the "data" folder.
